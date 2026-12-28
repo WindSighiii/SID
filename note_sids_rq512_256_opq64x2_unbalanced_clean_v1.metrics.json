@@ -1,0 +1,48 @@
+{
+  "n": 1980363,
+  "dim": 1024,
+  "config": {
+    "rq": [
+      512,
+      256
+    ],
+    "balance": null,
+    "opq": [
+      64,
+      64
+    ]
+  },
+  "unique_sid": 1733829,
+  "unique_sid_ratio": 0.8755107018258774,
+  "singleton_sid": 1584689,
+  "singleton_icr": 0.9139822900643605,
+  "mean_items_per_sid": 1.1421904928340685,
+  "p95_items_per_sid": 2.0,
+  "max_items_per_sid": 224,
+  "levels": [
+    {
+      "k": 512,
+      "used": 512,
+      "utilization": 1.0,
+      "gini": 0.25534981524693956
+    },
+    {
+      "k": 256,
+      "used": 256,
+      "utilization": 1.0,
+      "gini": 0.48348848520763615
+    },
+    {
+      "k": 64,
+      "used": 64,
+      "utilization": 1.0,
+      "gini": 0.3267025019529248
+    },
+    {
+      "k": 64,
+      "used": 64,
+      "utilization": 1.0,
+      "gini": 0.31322859906239414
+    }
+  ]
+}
